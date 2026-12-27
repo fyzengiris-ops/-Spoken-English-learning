@@ -123,7 +123,16 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q1"
-      ]
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q1"
+          ]
+        }
+      ],
+      "relatedIds": []
     },
     {
       "id": "w-enjoy",
@@ -139,6 +148,19 @@ window.ENGLISH_DATA = {
       "questions": [
         "q1",
         "q2"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q1",
+            "q2"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "p-enjoy",
+        "g-nonfinite"
       ]
     },
     {
@@ -154,7 +176,16 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q2"
-      ]
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q2"
+          ]
+        }
+      ],
+      "relatedIds": []
     },
     {
       "id": "w-produce",
@@ -169,6 +200,19 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q2"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q2"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "w-product",
+        "p-ideas",
+        "p-give"
       ]
     },
     {
@@ -184,6 +228,19 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q2"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q2"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "w-produce",
+        "p-ideas",
+        "p-give"
       ]
     },
     {
@@ -199,6 +256,18 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q3"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "p-keep",
+        "g-parallel"
       ]
     },
     {
@@ -214,6 +283,18 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q3"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "p-allow",
+        "g-relative"
       ]
     },
     {
@@ -229,6 +310,18 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q1"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q1"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "p-busy",
+        "g-count"
       ]
     },
     {
@@ -244,7 +337,16 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q3"
-      ]
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": []
     },
     {
       "id": "w-find",
@@ -259,6 +361,18 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q3"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "p-hope",
+        "s-link"
       ]
     },
     {
@@ -274,7 +388,16 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q1"
-      ]
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q1"
+          ]
+        }
+      ],
+      "relatedIds": []
     },
     {
       "id": "p-interest",
@@ -289,6 +412,18 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q1"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q1"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "g-relative",
+        "s-link"
       ]
     },
     {
@@ -304,6 +439,18 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q1"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q1"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "w-work",
+        "g-count"
       ]
     },
     {
@@ -320,7 +467,16 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q1"
-      ]
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q1"
+          ]
+        }
+      ],
+      "relatedIds": []
     },
     {
       "id": "p-enjoy",
@@ -336,6 +492,19 @@ window.ENGLISH_DATA = {
       "questions": [
         "q1",
         "q2"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q1",
+            "q2"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "w-enjoy",
+        "g-nonfinite"
       ]
     },
     {
@@ -352,7 +521,16 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q2"
-      ]
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q2"
+          ]
+        }
+      ],
+      "relatedIds": []
     },
     {
       "id": "p-ideas",
@@ -367,6 +545,19 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q2"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q2"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "w-product",
+        "w-produce",
+        "p-give"
       ]
     },
     {
@@ -382,6 +573,19 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q2"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q2"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "w-product",
+        "w-produce",
+        "p-ideas"
       ]
     },
     {
@@ -398,6 +602,18 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q3"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "w-find",
+        "s-link"
       ]
     },
     {
@@ -413,6 +629,18 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q3"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "w-grow",
+        "g-parallel"
       ]
     },
     {
@@ -428,6 +656,22 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q3"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "w-allow",
+        "g-relative",
+        "p-make",
+        "p-help",
+        "p-let",
+        "g-nonfinite"
       ]
     },
     {
@@ -443,6 +687,20 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q3"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "p-help",
+        "p-let",
+        "p-allow",
+        "g-nonfinite"
       ]
     },
     {
@@ -458,6 +716,20 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q3"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "p-make",
+        "p-let",
+        "p-allow",
+        "g-nonfinite"
       ]
     },
     {
@@ -473,6 +745,20 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q3"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "p-make",
+        "p-help",
+        "p-allow",
+        "g-nonfinite"
       ]
     },
     {
@@ -488,7 +774,16 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q1"
-      ]
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q1"
+          ]
+        }
+      ],
+      "relatedIds": []
     },
     {
       "id": "g-relative",
@@ -507,6 +802,22 @@ window.ENGLISH_DATA = {
         "q1",
         "q2",
         "q3"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q1",
+            "q2",
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "w-allow",
+        "p-allow",
+        "p-interest",
+        "s-link"
       ]
     },
     {
@@ -526,6 +837,24 @@ window.ENGLISH_DATA = {
         "q1",
         "q2",
         "q3"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q1",
+            "q2",
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "w-enjoy",
+        "p-enjoy",
+        "p-make",
+        "p-help",
+        "p-let",
+        "p-allow"
       ]
     },
     {
@@ -543,6 +872,19 @@ window.ENGLISH_DATA = {
       "questions": [
         "q1",
         "q2"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q1",
+            "q2"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "w-work",
+        "p-busy"
       ]
     },
     {
@@ -559,6 +901,18 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q3"
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "w-grow",
+        "p-keep"
       ]
     },
     {
@@ -575,7 +929,16 @@ window.ENGLISH_DATA = {
       "source": "2026-12-27",
       "questions": [
         "q1"
-      ]
+      ],
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q1"
+          ]
+        }
+      ],
+      "relatedIds": []
     },
     {
       "id": "s-link",
@@ -597,7 +960,24 @@ window.ENGLISH_DATA = {
         "q3"
       ],
       "status": "待跟读",
-      "note": "find a 在学习机制中已示范；其他例子为整理时补充，尚未进行实际跟读。"
+      "note": "find a 在学习机制中已示范；其他例子为整理时补充，尚未进行实际跟读。",
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q1",
+            "q2",
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "w-find",
+        "p-hope",
+        "p-interest",
+        "g-relative",
+        "s-stress"
+      ]
     },
     {
       "id": "s-stress",
@@ -616,7 +996,19 @@ window.ENGLISH_DATA = {
         "q3"
       ],
       "status": "待跟读",
-      "note": "本次整理时补充的发音建议，未验证实际发音。"
+      "note": "本次整理时补充的发音建议，未验证实际发音。",
+      "sources": [
+        {
+          "sessionId": "2026-12-27",
+          "questions": [
+            "q2",
+            "q3"
+          ]
+        }
+      ],
+      "relatedIds": [
+        "s-link"
+      ]
     }
   ]
 };
